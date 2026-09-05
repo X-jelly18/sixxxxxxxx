@@ -1,12 +1,12 @@
 const https = require('https');
 
 module.exports = (req, res) => {
-  const backendHost = 'te.ayanakojivps.shop';
+  const backendHost = 'six.ayanakojivps.shop';
   const backendPath = req.url;
 
   const options = {
     hostname: backendHost,
-    port: 443,
+    port: 80,
     path: backendPath,
     method: req.method,
     headers: {
