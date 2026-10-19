@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/nutter/nut" }
+    { "source": "/(.*)", "destination": "/api/nut" }
   ]
 }
